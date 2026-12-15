@@ -1,0 +1,15 @@
+format = """
+[$username@arch](yellow bold) $directory$git_branch$character
+"""
+
+[username]
+show_always = true
+format = "[$user]($style)"
+style_user = "yellow bold"
+
+[directory]
+style = "blue"
+
+[character]
+success_symbol = "[❯](green)"
+error_symbol = "[❯](red)"
