@@ -1,0 +1,13 @@
+# Never commit these
+*.bak
+*.backup
+*.zwc
+.zcompdump*
+**/.zsh_history
+**/.git/
+**/.cache/
+*.log
+.DS_Store
+# Local overrides / machine-specific
+home/.config/hypr/monitors.conf
+home/.gitconfig
