@@ -1,0 +1,5 @@
+# Copy to monitors.conf and edit for your displays
+# See https://wiki.hyprland.org/Configuring/Monitors/
+# monitor=name,resolution@refresh,position,scale
+# Example (single 1080p monitor):
+monitor=,preferred,auto,1
