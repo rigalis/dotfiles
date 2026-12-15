@@ -1,0 +1,50 @@
+/* User custom styles */
+
+/* ============================================================
+ * Slimmer bar
+ * The bar surface was 38px tall because the vertical button/pill
+ * margins (0.41em + 0.3em) inflated it well past the configured
+ * "height": 10. Trim only the vertical box model here; font size,
+ * icons and horizontal spacing are left untouched.
+ * ============================================================ */
+
+window#waybar {
+    min-height: 0;
+}
+
+/* Tighten the pill groups (top/bottom only) */
+window#waybar.top #pill,
+window#waybar.bottom #pill,
+window#waybar.top #leaf,
+window#waybar.bottom #leaf,
+window#waybar.top #leaf-inverse,
+window#waybar.bottom #leaf-inverse {
+    margin-top: 0.08em;
+    margin-bottom: 0.08em;
+    padding-top: 0em;
+    padding-bottom: 0em;
+}
+
+/* Tighten inner buttons of every module */
+window#waybar.top button,
+window#waybar.bottom button {
+    margin-top: 0.1em;
+    margin-bottom: 0.1em;
+    padding-top: 0em;
+    padding-bottom: 0em;
+}
+
+/* Workspace / taskbar buttons carry their own 0.3em margins */
+window#waybar #workspaces button,
+window#waybar #taskbar button {
+    margin-top: 0.1em;
+    margin-bottom: 0.1em;
+    padding-top: 0em;
+    padding-bottom: 0em;
+}
+
+/* Snappier waybar tooltips/menus (default is 0.25s) */
+tooltip,
+menu {
+    animation-duration: 0.12s;
+}
